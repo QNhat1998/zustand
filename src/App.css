@@ -1,0 +1,189 @@
+/* Reset & Base */
+body {
+  margin: 0;
+  background-color: #f4f7f9;
+  font-family: "Inter", system-ui, sans-serif;
+  color: #334155;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Header & Stats */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.title-section h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #1e293b;
+}
+
+.title-section p {
+  color: #64748b;
+  margin: 5px 0 0;
+}
+
+.stats-group {
+  display: flex;
+  gap: 15px;
+}
+
+.stat-card {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+/* Form */
+.add-pitch-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-pitch-form input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.add-pitch-form input:focus {
+  border-color: #3b82f6;
+}
+
+.btn-add {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Grid & Cards */
+.pitch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.pitch-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.pitch-card:hover {
+  transform: translateY(-5px);
+}
+
+.pitch-card.booked {
+  background-color: #fdf2f2;
+  border: 1px solid #fee2e2;
+}
+
+.vip-badge {
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  background: #f59e0b;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.pitch-info h3 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.status-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.available .status-text {
+  color: #10b981;
+}
+.booked .status-text {
+  color: #ef4444;
+}
+
+.price-tag {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.price-tag label {
+  font-size: 0.8rem;
+}
+
+.price-tag input {
+  width: 60px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 4px;
+  text-align: center;
+}
+
+.btn-status {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.available .btn-status {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.booked .btn-status {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-status:hover {
+  filter: brightness(0.9);
+}
